@@ -7,6 +7,6 @@
     "node": ">=24"
   },
   "scripts": {
-    "test": "node --test scripts/developer-labs.test.mjs"
+    "test": "node --test scripts/developer-labs.test.mjs scripts/bolt-deployment.test.mjs"
   }
 }
